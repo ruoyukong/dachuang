@@ -1,0 +1,88 @@
+{
+	"pages": [ 
+		{
+			"path": "pages/equipment/equipment",
+			"style": {
+				"navigationBarTitleText": "设备"
+			}
+		},
+		{
+			"path": "pages/equipment/bind",
+			"style": {
+				"navigationBarTitleText": "绑定设备"
+			}
+		},
+		{
+			"path": "pages/equipment/health-report",
+			"style": {
+				"navigationBarTitleText": "健康报告"
+			}
+		},
+		{
+			"path": "pages/mine/mine",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "pages/mine/bind",
+			"style": {
+				"navigationBarTitleText": "申请绑定"
+			}
+		},
+		{
+			"path": "pages/mine/relations",
+			"style": {
+				"navigationBarTitleText": "关系列表"
+			}
+		},
+		{
+			"path": "pages/mine/complete-profile",
+			"style": {
+				"navigationBarTitleText": "完善个人信息"
+			}
+		},
+		{
+			"path": "pages/mine/personal-info",
+			"style": {
+				"navigationBarTitleText": "个人信息"
+			}
+		},
+		{
+			"path": "pages/list/list",
+			"style": {
+				"navigationBarTitleText": "列表"
+			}
+		}
+	],
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "智慧手环",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F5F5F5"
+	},
+	"tabBar": {
+		"color": "#666",
+		"selectedColor": "#1E88E5",
+		"list": [
+			{
+				"pagePath": "pages/equipment/equipment",
+				"text": "设备",
+				"iconPath": "/static/shebei1.png",
+				"selectedIconPath": "/static/shebei2.png"
+			},
+			{
+				"pagePath": "pages/list/list",
+				"text": "列表",
+				"iconPath": "/static/liebiao1.png",
+				"selectedIconPath": "/static/liebiao2.png"
+			},
+			{
+				"pagePath": "pages/mine/mine",
+				"text": "我的",
+				"iconPath": "/static/wode1.png",
+				"selectedIconPath": "/static/wode2.png"
+			}
+		]
+	}
+}
